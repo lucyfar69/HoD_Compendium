@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#111116">
-<title>Harmony of Despair — Resurrected Drop Compendium v2.1</title>
+<title>Harmony of Despair — Resurrected Drop Compendium v2.2</title>
 <style>
 
 
@@ -152,10 +152,16 @@ dialog#itemDialog::backdrop{background:#000b;backdrop-filter:blur(3px)}
 .ck{flex:none;display:inline-block;min-width:58px;text-align:center;padding:2px 8px;border-radius:999px;font-size:9px;font-weight:780;letter-spacing:.05em;text-transform:uppercase;border:1px solid #ffffff14}
 .ck.new{color:#a8dcb7;background:#24382c}.ck.bal{color:#a7c9f1;background:#263a53}.ck.chg{color:#cfb4f2;background:#3a2b52}.ck.fix{color:#f0cf7e;background:#4a3b1c}
 .change-list summary .tag{margin-left:8px;vertical-align:middle}.change-list b{color:var(--text)}
+#itemView>.panel,#changelogView>.panel{padding:20px;margin-bottom:18px}
+#itemView .section-head,#changelogView .section-head{padding:2px 2px 0}
+#itemView .search-wrap{margin:4px 2px 0}
+#changelogView .change-list{padding:0 2px}
+@media(max-width:650px){#itemView>.panel,#changelogView>.panel{padding:13px}}
+#itemView .item-results{padding:0 4px}
 </style>
 </head>
 <body>
-<header class="topbar"><div class="brand"><div class="brand-mark">H</div><div><div class="brand-title">HARMONY OF DESPAIR</div><div class="brand-sub">Resurrected · Drop Compendium</div></div></div><div class="top-meta"><span>Chest + enemy drop reference</span><span class="version">v2.1 · LIST UPDATED 2026-12-07</span></div></header>
+<header class="topbar"><div class="brand"><div class="brand-mark">H</div><div><div class="brand-title">HARMONY OF DESPAIR</div><div class="brand-sub">Resurrected · Drop Compendium</div></div></div><div class="top-meta"><span>Chest + enemy drop reference</span><span class="version">Lucyfar's Compendium v2.2 · LIST UPDATED 2026-12-07</span></div></header>
 <main class="shell">
  <section class="intro"><div><div class="eyebrow">The Resurrected Edition</div><h1>Find your next drop.</h1><p>Browse the Resurrected chest data by chapter or by character, or look up any item to see every place it drops. Resurrected additions are marked throughout.</p></div><div class="intro-side"><strong>11 Chapters · 22 Tables</strong>Normal &amp; Hard · 15 Playable characters</div></section>
   <nav class="modebar" aria-label="Browse mode"><button class="mode-btn active" id="modeChapter">By Chapter</button><button class="mode-btn" id="modeCharacter">By Character</button><button class="mode-btn" id="modeItem">By Item</button><button class="mode-btn" id="modeChangelog">Changelogs</button></nav>
