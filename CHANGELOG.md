@@ -2,6 +2,14 @@
 
 What changed in each version of Lucyfar's Compendium.
 
+## 3.2 - Full-Height Page
+
+December 29, 2026
+
+- **Fix:** The background now fills the whole window. A strip at the bottom had another color.
+- **Fix:** On low laptop screens, the page fits without a short extra scroll.
+- **Fix:** The list of item types opens under its own button.
+
 ## 3.1 - Resurrected 0.56.2
 
 December 29, 2026
